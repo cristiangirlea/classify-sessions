@@ -11,3 +11,4 @@ Cursor was not used to build this repository; these rules mirror CLAUDE.md and A
 - `fixtures/labels/heldout.json` is never read while writing or tuning classifier rules.
 - Backend: `cd backend && go vet ./... && go test ./... -count=1`. Frontend: `cd frontend && npm ci && npm run contract:check && npm run typecheck && npm test && npm run build`.
 - Every number in a document comes from `evidence/` via the corpus-check skill.
+- Changelog lines and releases: AGENTS.md, "Changelog and releases".
