@@ -44,3 +44,13 @@ in Go, `npm run contract:check` and `test/contract.test.ts` in the frontend) mus
 ## Cursor
 
 `.cursor/rules/*.mdc` mirror these rules for parity. Cursor was not used to build this repository.
+
+## Changelog and releases
+
+`CHANGELOG.md` follows Keep a Changelog. A change users get has its line under `## [Unreleased]`,
+added in one Markdown-only changelog PR after the code PRs merge (one per batch; CI-, test- and
+internal-docs-only changes skip it). A release, only when a maintainer asks, is a prep PR that moves
+those lines under `## [X.Y.Z] - YYYY-MM-DD`, leaves Unreleased empty, updates the compare links and
+every place naming the version, and says "Part of #N", never a closing keyword; after it merges with
+the local checks passing, a maintainer tags `vX.Y.Z` on that merge commit and the GitHub release
+notes are that section.
